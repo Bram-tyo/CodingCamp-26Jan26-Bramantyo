@@ -1,0 +1,196 @@
+@import url(https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4);
+
+hr {
+  color: 2C1320;;
+}
+
+ul.a {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  }
+
+ul.a li {
+  float: left;
+}
+
+ul.a li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.a li a:hover {
+  background-color: #5F4B66;
+  border-radius: 3%;
+}
+
+ul{
+    list-style-type: circle;
+    text-align: justify;
+}
+
+header {
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: 2C1320;
+}
+body {
+    background-color: 5F4B66;
+    color: var(--color-white); /* #fff */
+    
+}
+
+.visi-misi {
+  background-color: #ffffff14;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  min-width: 280px;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
+
+.hq-box {
+  text-align: center;
+}
+
+.hq-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+
+.section{
+    opacity: 50%;
+    background-size: cover;
+    padding-right: 50px;
+    padding-left: 50px;
+    transition: padding-bottom 2s;
+    color: white;
+  }
+
+
+.section:hover{
+    opacity: 100%;
+    text-overflow: ellipsis;
+    padding-bottom: 60px;
+    
+    
+}
+
+/* Buat Portfolio */
+
+.project-card {
+  background-color: #ffffff14;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+
+  object-fit: cover;
+
+}
+
+.card-body {
+  padding: 15px;
+  text-align: left;
+}
+
+.card-body h3 {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.card-body p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.card-body span {
+  font-size: 12px;
+  color: #ddd;
+}
+
+
+/* Message uss */
+.message-container {
+  max-width: 1000px;
+  margin: auto;
+  
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+@media (min-width: 768px) {
+  .message-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.message-container input, .message-container textarea{
+  background-color: #856699;
+}
+
+.message-form {
+  background: #ffffff14;
+  padding: 25px;
+
+  border-radius: 12px;
+}
+
+.message-form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.message-form input,
+.message-form textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.message-form button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #2C1320;
+  color: white;
+  cursor: pointer;
+}
+
+/* Output Box */
+
+.message-output {
+  background: #ffffff14;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: left;
+}
